@@ -2,6 +2,8 @@
 
 A responsive web application that fetches and displays real-time weather details for any city using the Fetch API.
 
+**Live Demo:** [https://anu43-sy.github.io/Wheather-app/](https://anu43-sy.github.io/Wheather-app/)
+
 ## Features
 
 - Search real-time weather by city name
@@ -18,6 +20,5 @@ A responsive web application that fetches and displays real-time weather details
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/anu43-sy/Wheather-app.git](https://github.com/anu43-sy/Wheather-app.git)
+   git clone https://github.com/anu43-sy/Wheather-app.git
    cd Wheather-app
-   **Live Demo:** [https://anu43-sy.github.io/Wheather-app/](https://anu43-sy.github.io/Wheather-app/)
