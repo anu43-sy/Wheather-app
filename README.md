@@ -20,3 +20,4 @@ A responsive web application that fetches and displays real-time weather details
    ```bash
    git clone [https://github.com/anu43-sy/Wheather-app.git](https://github.com/anu43-sy/Wheather-app.git)
    cd Wheather-app
+   **Live Demo:** [https://anu43-sy.github.io/Wheather-app/](https://anu43-sy.github.io/Wheather-app/)
